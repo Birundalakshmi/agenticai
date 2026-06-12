@@ -1,0 +1,99 @@
+# -----------------------------
+# OS / Editors
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# Windows
+Desktop.ini
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Linting
+.mypy_cache/
+.ruff_cache/
+
+# Type checking
+.dmypy.json
+
+# Django/Flask/etc. (common)
+*.log
+*.pot
+*.mo
+
+# Databases / local state
+*.sqlite
+*.sqlite3
+*.db
+
+# Environment variables
+.env
+.env.*
+
+# -----------------------------
+# Node / React / Vite
+# -----------------------------
+node_modules/
+
+# Vite
+.vite/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# -----------------------------
+# Backend / Frontend local files
+# -----------------------------
+backend/*.sqlite
+backend/*.db
+
+frontend/node_modules/
+
+# -----------------------------
+# Generated projects (keep marker file)
+# -----------------------------
+generated_projects/*
+!generated_projects/.gitkeep
+
+# If you later add another keep file, whitelist it here
+# !generated_projects/<file>
